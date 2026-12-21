@@ -2,344 +2,344 @@
   "NVDA": {
     "label": "AVOID / WAIT",
     "score": 50,
-    "last_price": 141.22000122070312,
-    "updated": "2026-12-18T22:38:31.090464+00:00",
+    "last_price": 141.44000244140625,
+    "updated": "2026-12-21T21:26:24.256625+00:00",
     "last_event": "BREAKOUT"
   },
   "AAPL": {
-    "label": "WATCH",
-    "score": 70,
-    "last_price": 337.760009765625,
-    "updated": "2026-12-18T22:38:31.576051+00:00",
-    "last_event": "BREAKOUT"
-  },
-  "MSFT": {
     "label": "AVOID / WAIT",
     "score": 59,
-    "last_price": 452.1499938964844,
-    "updated": "2026-12-18T22:38:32.110424+00:00",
+    "last_price": 342.010009765625,
+    "updated": "2026-12-21T21:26:26.107101+00:00",
+    "last_event": "NEAR_RESISTANCE"
+  },
+  "MSFT": {
+    "label": "WATCH",
+    "score": 70,
+    "last_price": 458.760009765625,
+    "updated": "2026-12-21T21:26:26.459520+00:00",
     "last_event": "BREAKOUT"
   },
   "GOOGL": {
     "label": "AVOID / WAIT",
-    "score": 44,
-    "last_price": 282.489990234375,
-    "updated": "2026-12-18T22:38:32.547905+00:00",
-    "last_event": "NEAR_RESISTANCE"
+    "score": 33,
+    "last_price": 290.1600036621094,
+    "updated": "2026-12-21T21:26:28.267645+00:00",
+    "last_event": "BREAKOUT"
   },
   "META": {
-    "label": "BUY CANDIDATE",
-    "score": 81,
-    "last_price": 712.4600219726562,
-    "updated": "2026-12-18T22:38:32.990314+00:00",
-    "last_event": "NEAR_RESISTANCE"
+    "label": "WATCH",
+    "score": 67,
+    "last_price": 722.489990234375,
+    "updated": "2026-12-21T21:26:30.148525+00:00",
+    "last_event": "BREAKOUT"
   },
   "TSLA": {
     "label": "AVOID / WAIT",
     "score": 56,
-    "last_price": 393.3299865722656,
-    "updated": "2026-12-18T22:38:33.487283+00:00",
+    "last_price": 391.5400085449219,
+    "updated": "2026-12-21T21:26:30.452336+00:00",
     "last_event": "BREAKOUT"
   },
   "AMD": {
     "label": "WATCH",
     "score": 70,
-    "last_price": 512.8400268554688,
-    "updated": "2026-12-18T22:38:35.478387+00:00",
-    "last_event": "NEAR_RESISTANCE"
+    "last_price": 504.94000244140625,
+    "updated": "2026-12-21T21:26:32.224656+00:00",
+    "last_event": "NEAR_SUPPORT"
   },
   "AVGO": {
-    "label": "WATCH",
-    "score": 61,
-    "last_price": 391.04998779296875,
-    "updated": "2026-12-18T22:38:37.542735+00:00",
-    "last_event": "NEAR_RESISTANCE"
+    "label": "AVOID / WAIT",
+    "score": 58,
+    "last_price": 399.7900085449219,
+    "updated": "2026-12-21T21:26:34.095308+00:00",
+    "last_event": "BREAKOUT"
   },
   "NFLX": {
-    "label": "WATCH",
-    "score": 61,
-    "last_price": 61.529998779296875,
-    "updated": "2026-12-18T22:38:37.975524+00:00",
+    "label": "AVOID / WAIT",
+    "score": 50,
+    "last_price": 63.06999969482422,
+    "updated": "2026-12-21T21:26:34.460521+00:00",
     "last_event": "BREAKOUT"
   },
   "LLY": {
-    "label": "WATCH",
-    "score": 67,
-    "last_price": 1315.0,
-    "updated": "2026-12-18T22:38:38.477286+00:00",
-    "last_event": "BREAKDOWN"
+    "label": "AVOID / WAIT",
+    "score": 56,
+    "last_price": 1314.469970703125,
+    "updated": "2026-12-21T21:26:36.369694+00:00",
+    "last_event": "NEAR_RESISTANCE"
   },
   "JNJ": {
     "label": "AVOID / WAIT",
-    "score": 42,
-    "last_price": 254.11000061035156,
-    "updated": "2026-12-18T22:38:40.575593+00:00",
+    "score": 31,
+    "last_price": 254.42999267578125,
+    "updated": "2026-12-21T21:26:36.775083+00:00",
     "last_event": "NEAR_SUPPORT"
   },
   "PFE": {
     "label": "AVOID / WAIT",
-    "score": 31,
-    "last_price": 25.790000915527344,
-    "updated": "2026-12-18T22:38:41.048155+00:00",
-    "last_event": "NEAR_SUPPORT"
+    "score": 20,
+    "last_price": 26.110000610351562,
+    "updated": "2026-12-21T21:26:38.753762+00:00",
+    "last_event": "BREAKOUT"
   },
   "ABBV": {
     "label": "WATCH",
-    "score": 78,
-    "last_price": 285.1700134277344,
-    "updated": "2026-12-18T22:38:43.178599+00:00",
-    "last_event": "NEAR_SUPPORT"
+    "score": 67,
+    "last_price": 287.3299865722656,
+    "updated": "2026-12-21T21:26:40.617214+00:00",
+    "last_event": "NEAR_RESISTANCE"
   },
   "BA": {
     "label": "AVOID / WAIT",
     "score": 19,
-    "last_price": 156.33999633789062,
-    "updated": "2026-12-18T22:38:43.671281+00:00",
+    "last_price": 161.17999267578125,
+    "updated": "2026-12-21T21:26:41.038315+00:00",
     "last_event": "BREAKOUT"
   },
   "LMT": {
     "label": "WATCH",
-    "score": 78,
-    "last_price": 601.1599731445312,
-    "updated": "2026-12-18T22:38:44.166971+00:00",
+    "score": 67,
+    "last_price": 609.8099975585938,
+    "updated": "2026-12-21T21:26:41.659868+00:00",
     "last_event": "BREAKOUT"
   },
   "RTX": {
     "label": "WATCH",
-    "score": 78,
-    "last_price": 201.6999969482422,
-    "updated": "2026-12-18T22:38:44.762205+00:00",
+    "score": 67,
+    "last_price": 205.41000366210938,
+    "updated": "2026-12-21T21:26:42.082317+00:00",
     "last_event": "BREAKOUT"
   },
   "NOC": {
     "label": "AVOID / WAIT",
     "score": 41,
-    "last_price": 560.6699829101562,
-    "updated": "2026-12-18T22:38:45.327395+00:00",
+    "last_price": 566.8300170898438,
+    "updated": "2026-12-21T21:26:42.602442+00:00",
     "last_event": "BREAKOUT"
   },
   "JPM": {
     "label": "AVOID / WAIT",
-    "score": 42,
-    "last_price": 304.2300109863281,
-    "updated": "2026-12-18T22:38:45.816026+00:00",
-    "last_event": "BREAKOUT"
+    "score": 31,
+    "last_price": 305.92999267578125,
+    "updated": "2026-12-21T21:26:44.471773+00:00",
+    "last_event": "NEAR_SUPPORT"
   },
   "V": {
     "label": "WATCH",
     "score": 78,
-    "last_price": 428.2099914550781,
-    "updated": "2026-12-18T22:38:46.327785+00:00",
+    "last_price": 432.70001220703125,
+    "updated": "2026-12-21T21:26:44.841923+00:00",
     "last_event": "BREAKOUT"
   },
   "MA": {
     "label": "WATCH",
-    "score": 78,
-    "last_price": 654.7999877929688,
-    "updated": "2026-12-18T22:38:46.938465+00:00",
-    "last_event": "BREAKOUT"
+    "score": 67,
+    "last_price": 658.989990234375,
+    "updated": "2026-12-21T21:26:46.655389+00:00",
+    "last_event": "NEAR_RESISTANCE"
   },
   "PYPL": {
     "label": "AVOID / WAIT",
-    "score": 53,
-    "last_price": 55.369998931884766,
-    "updated": "2026-12-18T22:38:47.382760+00:00",
-    "last_event": "BREAKOUT"
+    "score": 42,
+    "last_price": 55.41999816894531,
+    "updated": "2026-12-21T21:26:48.445492+00:00",
+    "last_event": "NEAR_RESISTANCE"
   },
   "WMT": {
     "label": "AVOID / WAIT",
-    "score": 50,
-    "last_price": 121.77999877929688,
-    "updated": "2026-12-18T22:38:47.866720+00:00",
-    "last_event": "BREAKOUT"
+    "score": 39,
+    "last_price": 121.66000366210938,
+    "updated": "2026-12-21T21:26:50.435886+00:00",
+    "last_event": "NEAR_SUPPORT"
   },
   "COST": {
-    "label": "WATCH",
-    "score": 78,
-    "last_price": 1041.02001953125,
-    "updated": "2026-12-18T22:38:48.315817+00:00",
-    "last_event": "BREAKOUT"
+    "label": "AVOID / WAIT",
+    "score": 56,
+    "last_price": 1030.56005859375,
+    "updated": "2026-12-21T21:26:52.521549+00:00",
+    "last_event": "NEAR_SUPPORT"
   },
   "KO": {
     "label": "AVOID / WAIT",
-    "score": 56,
-    "last_price": 93.37999725341797,
-    "updated": "2026-12-18T22:38:48.845799+00:00",
-    "last_event": "BREAKOUT"
+    "score": 44,
+    "last_price": 92.77999877929688,
+    "updated": "2026-12-21T21:26:54.421171+00:00",
+    "last_event": "NEAR_SUPPORT"
   },
   "PEP": {
     "label": "AVOID / WAIT",
-    "score": 52,
-    "last_price": 139.3699951171875,
-    "updated": "2026-12-18T22:38:49.348330+00:00",
-    "last_event": "BREAKOUT"
+    "score": 41,
+    "last_price": 136.8300018310547,
+    "updated": "2026-12-21T21:26:56.316788+00:00",
+    "last_event": "BREAKDOWN"
   },
   "XOM": {
     "label": "AVOID / WAIT",
     "score": 48,
-    "last_price": 154.30999755859375,
-    "updated": "2026-12-18T22:38:49.857038+00:00",
+    "last_price": 155.89999389648438,
+    "updated": "2026-12-21T21:26:56.734664+00:00",
     "last_event": "BREAKOUT"
   },
   "CVX": {
     "label": "AVOID / WAIT",
     "score": 59,
-    "last_price": 200.57000732421875,
-    "updated": "2026-12-18T22:38:50.364653+00:00",
+    "last_price": 204.2899932861328,
+    "updated": "2026-12-21T21:26:57.161943+00:00",
     "last_event": "BREAKOUT"
   },
   "TSM": {
-    "last_event": "BREAKOUT",
+    "last_event": "NEAR_RESISTANCE",
     "label": "AVOID / WAIT",
     "score": 50,
-    "last_price": 355.05999755859375,
-    "updated": "2026-12-18T22:38:50.879592+00:00"
+    "last_price": 358.0400085449219,
+    "updated": "2026-12-21T21:26:59.024777+00:00"
   },
   "ASML": {
-    "last_event": "BREAKOUT",
-    "label": "WATCH",
-    "score": 61,
-    "last_price": 1434.4300537109375,
-    "updated": "2026-12-18T22:38:51.419157+00:00"
+    "last_event": "NEAR_SUPPORT",
+    "label": "AVOID / WAIT",
+    "score": 50,
+    "last_price": 1408.56005859375,
+    "updated": "2026-12-21T21:27:00.982028+00:00"
   },
   "MU": {
     "last_event": "BREAKDOWN",
-    "label": "WATCH",
-    "score": 72,
-    "last_price": 806.3699951171875,
-    "updated": "2026-12-18T22:38:52.067657+00:00"
+    "label": "AVOID / WAIT",
+    "score": 50,
+    "last_price": 800.0,
+    "updated": "2026-12-21T21:27:01.413429+00:00"
   },
   "QCOM": {
-    "last_event": "NEAR_RESISTANCE",
+    "last_event": "BREAKDOWN",
     "label": "AVOID / WAIT",
-    "score": 38,
-    "last_price": 168.85000610351562,
-    "updated": "2026-12-18T22:38:52.529563+00:00"
+    "score": 25,
+    "last_price": 165.14999389648438,
+    "updated": "2026-12-21T21:27:03.327204+00:00"
   },
   "AMAT": {
-    "label": "WATCH",
-    "score": 61,
-    "last_price": 328.260009765625,
-    "updated": "2026-12-18T22:38:54.666645+00:00",
-    "last_event": "NEAR_RESISTANCE"
+    "label": "AVOID / WAIT",
+    "score": 50,
+    "last_price": 317.75,
+    "updated": "2026-12-21T21:27:05.201851+00:00",
+    "last_event": "NEAR_SUPPORT"
   },
   "LRCX": {
-    "last_event": "NEAR_SUPPORT",
-    "label": "WATCH",
-    "score": 61,
-    "last_price": 197.17999267578125,
-    "updated": "2026-12-18T22:38:56.767152+00:00"
+    "last_event": "BREAKDOWN",
+    "label": "AVOID / WAIT",
+    "score": 50,
+    "last_price": 191.1300048828125,
+    "updated": "2026-12-21T21:27:07.129285+00:00"
   },
   "ARM": {
     "last_event": "NEAR_RESISTANCE",
     "label": "AVOID / WAIT",
     "score": 39,
-    "last_price": 195.25,
-    "updated": "2026-12-18T22:38:58.881766+00:00"
+    "last_price": 197.1999969482422,
+    "updated": "2026-12-21T21:27:07.502644+00:00"
   },
   "SMCI": {
-    "last_event": "BREAKOUT",
-    "label": "WATCH",
-    "score": 61,
-    "last_price": 26.059999465942383,
-    "updated": "2026-12-18T22:38:59.513341+00:00"
+    "last_event": "NEAR_RESISTANCE",
+    "label": "AVOID / WAIT",
+    "score": 50,
+    "last_price": 26.450000762939453,
+    "updated": "2026-12-21T21:27:09.312370+00:00"
   },
   "PLTR": {
-    "last_event": "BREAKOUT",
+    "last_event": "NEAR_RESISTANCE",
     "label": "WATCH",
     "score": 70,
-    "last_price": 204.25999450683594,
-    "updated": "2026-12-18T22:38:59.960848+00:00"
+    "last_price": 207.0399932861328,
+    "updated": "2026-12-21T21:27:11.172777+00:00"
   },
   "AMZN": {
     "last_event": "BREAKOUT",
-    "label": "WATCH",
-    "score": 64,
-    "last_price": 264.3800048828125,
-    "updated": "2026-12-18T22:39:00.414206+00:00"
+    "label": "AVOID / WAIT",
+    "score": 53,
+    "last_price": 269.6199951171875,
+    "updated": "2026-12-21T21:27:11.540469+00:00"
   },
   "ORCL": {
     "last_event": "NEAR_RESISTANCE",
     "label": "AVOID / WAIT",
     "score": 39,
-    "last_price": 120.45999908447266,
-    "updated": "2026-12-18T22:39:02.541757+00:00"
+    "last_price": 120.9800033569336,
+    "updated": "2026-12-21T21:27:11.933820+00:00"
   },
   "CRM": {
-    "last_event": "NEAR_SUPPORT",
+    "last_event": "BREAKDOWN",
     "label": "AVOID / WAIT",
-    "score": 53,
-    "last_price": 157.66000366210938,
-    "updated": "2026-12-18T22:39:03.084485+00:00"
+    "score": 42,
+    "last_price": 155.35000610351562,
+    "updated": "2026-12-21T21:27:13.770881+00:00"
   },
   "NOW": {
-    "last_event": "NEAR_RESISTANCE",
+    "last_event": "NEAR_SUPPORT",
     "label": "AVOID / WAIT",
-    "score": 44,
-    "last_price": 79.48999786376953,
-    "updated": "2026-12-18T22:39:05.100409+00:00"
+    "score": 33,
+    "last_price": 78.58999633789062,
+    "updated": "2026-12-21T21:27:15.570960+00:00"
   },
   "SNOW": {
     "label": "WATCH",
     "score": 64,
-    "last_price": 294.8800048828125,
-    "updated": "2026-12-18T22:39:05.591644+00:00",
+    "last_price": 296.9200134277344,
+    "updated": "2026-12-21T21:27:15.929526+00:00",
     "last_event": "BREAKOUT"
   },
   "ADBE": {
-    "last_event": "BREAKOUT",
+    "last_event": "NEAR_SUPPORT",
     "label": "AVOID / WAIT",
-    "score": 33,
-    "last_price": 205.08999633789062,
-    "updated": "2026-12-18T22:39:07.730144+00:00"
+    "score": 22,
+    "last_price": 202.61000061035156,
+    "updated": "2026-12-21T21:27:17.807071+00:00"
   },
   "MDB": {
-    "last_event": "NEAR_RESISTANCE",
+    "last_event": "BREAKOUT",
     "label": "AVOID / WAIT",
-    "score": 31,
-    "last_price": 270.3800048828125,
-    "updated": "2026-12-18T22:39:08.137591+00:00"
+    "score": 44,
+    "last_price": 277.3800048828125,
+    "updated": "2026-12-21T21:27:19.575614+00:00"
   },
   "PANW": {
     "last_event": "BREAKOUT",
-    "label": "BUY CANDIDATE",
-    "score": 89,
-    "last_price": 487.45001220703125,
-    "updated": "2026-12-18T22:39:08.561713+00:00"
+    "label": "WATCH",
+    "score": 78,
+    "last_price": 493.260009765625,
+    "updated": "2026-12-21T21:27:19.958439+00:00"
   },
   "CRWD": {
     "last_event": "BREAKOUT",
     "label": "WATCH",
-    "score": 79,
-    "last_price": 255.13999938964844,
-    "updated": "2026-12-18T22:39:08.960338+00:00"
+    "score": 66,
+    "last_price": 256.1199951171875,
+    "updated": "2026-12-21T21:27:20.327955+00:00"
   },
   "FTNT": {
-    "last_event": "BREAKOUT",
+    "last_event": "NEAR_RESISTANCE",
     "label": "WATCH",
     "score": 78,
-    "last_price": 189.82000732421875,
-    "updated": "2026-12-18T22:39:09.570171+00:00"
+    "last_price": 195.1300048828125,
+    "updated": "2026-12-21T21:27:22.147966+00:00"
   },
   "SHOP": {
-    "last_event": "BUY_CANDIDATE",
-    "label": "BUY CANDIDATE",
-    "score": 81,
-    "last_price": 165.7100067138672,
-    "updated": "2026-12-18T22:39:13.495147+00:00"
+    "last_event": "BREAKOUT",
+    "label": "WATCH",
+    "score": 70,
+    "last_price": 173.64999389648438,
+    "updated": "2026-12-21T21:27:24.330184+00:00"
   },
   "TTD": {
     "last_event": "BREAKOUT",
     "label": "AVOID / WAIT",
     "score": 36,
-    "last_price": 15.5,
-    "updated": "2026-12-18T22:39:13.971962+00:00"
+    "last_price": 15.289999961853027,
+    "updated": "2026-12-21T21:27:24.625652+00:00"
   },
   "UBER": {
-    "last_event": "BREAKOUT",
+    "last_event": "NEAR_RESISTANCE",
     "label": "AVOID / WAIT",
-    "score": 22,
-    "last_price": 59.83000183105469,
-    "updated": "2026-12-18T22:39:14.408061+00:00"
+    "score": 11,
+    "last_price": 60.41999816894531,
+    "updated": "2026-12-21T21:27:26.458079+00:00"
   }
 }
